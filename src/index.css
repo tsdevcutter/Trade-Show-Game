@@ -324,13 +324,23 @@ img.badge-medal {
 }
 .bar-fader{
   background-color: #f6f6f6;
-  width: 100%;
+  overflow: hidden;
+  width: 0px;
   height: 60px;
   border-radius: 30px;
   position: relative;
   padding: 9px 15px;
   display: flex;
   justify-content: space-between;
+  animation: growBar 2s ease forwards; 
+}
+@keyframes growBar {
+  from {
+    width: 0;
+  }
+  to {
+    width: 100%;
+  }
 }
 .leader-board-area {
   padding: 10px;

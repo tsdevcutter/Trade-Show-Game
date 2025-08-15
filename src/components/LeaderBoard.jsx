@@ -48,7 +48,10 @@ function LeaderBoard() {
                                   }}>
                                   <img src={imgMedal} className="badge-medal" />
                                 </div>                                
-                                <div className="bar-fader">
+                                <div className="bar-fader"
+                                  style={{
+                                      animationDelay: `${index * 0.5}s` // half-second extra delay per item
+                                    }}>
                                     <div className="content-lead">
                                       <div className="title-name">
                                         {lead.name} {lead.surname} - {lead.categoryname}
